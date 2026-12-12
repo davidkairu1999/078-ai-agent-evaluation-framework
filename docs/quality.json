@@ -1,0 +1,99 @@
+{
+  "source_sha256": {
+    ".github/workflows/ci.yml": "96e99f4785160aa8cb2782eef4a71d5ecd23e774e05ff7a2a0842739f8f5ec42",
+    ".gitignore": "031914d047f9db31009b9d492900530754199fc650bfb03579e9735ea6e4187f",
+    "MANIFEST.in": "9e713234befe015a55f27539404b62083901d4c51d39a6cbd674c450ecb042f8",
+    "agenteval/__init__.py": "c52a153568e9559b6b37a01522258ef644248e39b9e4659a7799e860e4405dfb",
+    "agenteval/__main__.py": "bc8ed1b535a16d66ebcd454366d9f82c0a047978759b2e43a0119d128634ab6b",
+    "agenteval/agent.py": "549e5404cea9740e7e35769670c3d2a195e6dd587ff9af488d4ee6fbee01025a",
+    "agenteval/baseline.py": "4a4fbd47e405801fae0866543da05ff86f1c19ba7c3da22a5e46a8caf59a91a1",
+    "agenteval/data/cases.json": "a91cd02a5002bbcee68994b71ab78e1c8557fc1038e44a16abb7bf4ed95a12e4",
+    "agenteval/demo.py": "04ed6a7918f44675f5582c2ee819c2a6084a236d23f3e7bfbf3beafb371bf4c1",
+    "agenteval/environment.py": "22335caa999af97a4d17a6f9324dc2ef31c331f975386239b5c1baa80ea7c1f3",
+    "agenteval/evaluation.py": "30e61a776da6b650ddd105dc873ccdb95013397030ad5963549c299f6777445b",
+    "agenteval/faults.py": "af487d575c8f12ebf38c0fb930b37b2d6aef8e9cd1789742b2ac440cbb9934f0",
+    "agenteval/llm-provenance.json": "05c8b3af9c2613d6cda3f3177fa9df97095bed1e96c8b7cef379015e4b446f25",
+    "agenteval/llm.py": "e88d0ecd426c17d9cf0b6248b852836c6ead0f285b91189ae7a048db7c08c0c3",
+    "agenteval/runtime.py": "07473357cc026b5a6a23cc02a8b94d08d01f2039648a7463aef9809ef07a589d",
+    "agenteval/workspace.py": "a2f9fd124af70476565cc3324ee0c74d085b9bdd36e6ad10e0273aa1b97b46d2",
+    "pyproject.toml": "b078bccc090aa18b25962a815c9b812ed1d42ba3191e5eaa99d6a978a2b2215d",
+    "requirements-dev.in": "69581b0d75faedd22b43bbf3518803087814978d94e39649116da045e0135872",
+    "requirements-dev.txt": "7d48d0f92b7a296f2e883f15bb5668eaa03355abbe77ac4cc1f1daccf4da52fa",
+    "requirements-runtime.in": "801bb3bee39a69aaf4c51b8dc3e95ea71bd750ad18d4a90bac78e7130fb4fcdf",
+    "requirements-runtime.txt": "6434ca23bc1ff34dcf1fcc2d80c70c26bf8548cdcac1c83004ea6756f65f1ce7",
+    "scripts/ci_verify.py": "e333aa3c7a4857f34eb77279d7bb74a129fab41285574b570d1034d804c95d21",
+    "scripts/demo.py": "9876847abe6af731ab88fb4721a65a0ca25655904692293f03c6f272e44f631e",
+    "scripts/setup_runtime.py": "194edd322f0d76f830fc476e4c8bc15a992b2ae60bb01ea436a4e361b02c909c",
+    "scripts/verify_wheel.py": "9fda8be039ef4bf7e53ec03647da6c70788c37ff550e475358516fda60f2a3cf",
+    "scripts/with_runtime.py": "63378b632dd5557f9aeecfba9b3f08fbb988724e8377cfc3dd5fc4c6978fa5ee",
+    "tests/test_agent.py": "35f0d8b85e6257e365dc77f9f93cd042b806c9858440f17d201aac01804b38a7",
+    "tests/test_baseline.py": "708b060e59caece5c855ea5dc81fccef7315c392c2f7ab27296a16536c5d0536",
+    "tests/test_demo_cli.py": "f8fee19e409f26b9c856d3bf9f2f8b09990a6eaa0a2578db8708c01ace7bb5c9",
+    "tests/test_environment.py": "78606f06ad270e4e63ae2ce5560feed4cb01674be6bd405f2ca244af9e372225",
+    "tests/test_evaluation.py": "369833d103ca870318eb40e35bed67ec48c88605ce087cc4bd2d9f7dcb056363",
+    "tests/test_llm.py": "44967dd3d5f9d5ac462d918d5ec5ddbed92406ce230611b65120241c0f0f3c04",
+    "tests/test_runtime.py": "52557f194336c57708037ecfa4881cd8c6d311deabc5c274796fb00a1142390a",
+    "tests/test_workspace.py": "87d0e5ddd1d2a6542b16adc2842d76d2909a592994ca0e0ecaaadc1dd02fc6bf"
+  },
+  "status": "PASS",
+  "checks": {
+    "lint": {
+      "exit_code": 0
+    },
+    "format": {
+      "exit_code": 0
+    },
+    "tests": {
+      "exit_code": 0
+    },
+    "dependency-consistency": {
+      "exit_code": 0
+    },
+    "audit": {
+      "exit_code": 0
+    },
+    "build": {
+      "exit_code": 0
+    },
+    "installed-wheel": {
+      "exit_code": 0
+    }
+  },
+  "tests": {
+    "tests": 265,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "coverage": {
+    "covered_lines": 1275,
+    "num_statements": 1462,
+    "percent_covered": 84.92462311557789,
+    "percent_covered_display": "85",
+    "missing_lines": 187,
+    "excluded_lines": 0,
+    "percent_statements_covered": 87.20930232558139,
+    "percent_statements_covered_display": "87",
+    "num_branches": 528,
+    "num_partial_branches": 67,
+    "covered_branches": 415,
+    "missing_branches": 113,
+    "percent_branches_covered": 78.59848484848484,
+    "percent_branches_covered_display": "79"
+  },
+  "audit": {
+    "distributions": 53,
+    "findings": 0
+  },
+  "packaging": {
+    "status": "PASS",
+    "python": "3.12.2",
+    "platform": "macOS-26.7.4-arm64-arm-64bit",
+    "wheel_sha256": "748057e65d39a80e2e87e90c2ad111a3df0a9d491dc4c977f029f6546305d581",
+    "source_archive_sha256": "836068336f0defea54786a1ac50984b5faabf1b315bb37db92b663a7eca8e41f",
+    "source_archive_contents_verified": true,
+    "imported_from_installed_environment": true,
+    "demo_passed": true,
+    "temporary_environment_removed": true
+  }
+}

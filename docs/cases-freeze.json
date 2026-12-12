@@ -1,0 +1,11 @@
+{
+  "initial_sha256": "a67bf36bf4f45b16cf2919ac29e7b36c741aa5e62eeca912e9f6f7a01ece188b",
+  "final_sha256": "a91cd02a5002bbcee68994b71ab78e1c8557fc1038e44a16abb7bf4ed95a12e4",
+  "changed_case_ids": [
+    "dev-open-tasks",
+    "eval-search",
+    "eval-done-state"
+  ],
+  "model_inference_started": false,
+  "scope": "Evaluator-only undeclared limit bindings removed; request/fault/operator/state/answer labels unchanged."
+}

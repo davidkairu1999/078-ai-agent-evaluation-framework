@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "model": {
+    "id": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "upstream": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+    "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+    "file": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "bytes": 491400032,
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "license": "Apache-2.0",
+    "redistribution": "Model weights are excluded from Git. Any separate redistribution must preserve the upstream Apache-2.0 license and attribution.",
+    "quantization": "Q4_K_M",
+    "tokenizer": "Qwen2 tokenizer embedded in GGUF; covered by weight SHA256 and implemented by the pinned Ollama/llama.cpp runtime."
+  },
+  "runtime": {
+    "name": "Ollama",
+    "version": "0.40.19",
+    "source": "https://github.com/ollama/ollama/releases/tag/v0.40.19",
+    "license": "MIT",
+    "macos_installed_binary_sha256": "4c36b256b7114b5170fa8cb6f5bfc9a59a43621e9d5cf5fccc944a072b84f9f1",
+    "linux_archive": "ollama-linux-amd64.tar.zst",
+    "linux_archive_bytes": 1649689331,
+    "linux_archive_sha256": "8eb99f9dd91c82f4c51a2c891415bfbdf07bd43f627d82514c47dfd613d2070f",
+    "linux_source": "https://github.com/ollama/ollama/releases/download/v0.40.19/ollama-linux-amd64.tar.zst",
+    "linux_extraction": "Verify full archive hash first; stream bounded selected CPU binary/direct libraries with safe tar extraction; no global installation."
+  },
+  "inference": {
+    "temperature": 0,
+    "seed": 78,
+    "num_ctx": 2048,
+    "num_predict": 192,
+    "num_thread": 2,
+    "num_gpu": 0,
+    "keep_alive": 0,
+    "max_prompt_utf8_bytes": 1600,
+    "maximum_output_bytes": 4096,
+    "maximum_response_bytes": 65536,
+    "deadline_seconds": 30,
+    "schema": "Constrained JSON generation followed by independent jsonschema4.26.0 validation; local schema references only.",
+    "format": "Explicit trusted ChatML framing; supplied reserved role tokens are rejected.",
+    "context_limit": "Conservative UTF-8 byte bound plus framing/output allowance, not an exact tokenizer count. Actual reported prompt consumption is also checked; truncated evidence is explicitly labeled upstream."
+  },
+  "isolation": {
+    "backend": "http://127.0.0.1:11478",
+    "model_name": "project100-qwen078:latest",
+    "store": ".cache/ollama",
+    "weights": ".cache/llm",
+    "network": "Client allows one fixed loopback backend/model, no ambient proxies or redirects. Generation has no tools, external actions or arbitrary files.",
+    "existing_servers": "Occupied owned port fails closed. Existing11434 server and its model store are never controlled.",
+    "local_identity": "Existing local Ollama key required and preserved. No HOME or global configuration changes.",
+    "ci_identity": "Only isolated GitHub-hosted Actions may initialize absent ephemeral keys; newly created key files are tracked and removed after the owned process stops. No key material is recorded.",
+    "logs": "Raw server and importer output suppressed; structured receipts only. No raw prompts logged.",
+    "receipt": "evidence/runtime-lifecycle.json records actual imported manifest digest and cleanup booleans."
+  }
+}

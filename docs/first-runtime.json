@@ -1,0 +1,41 @@
+{
+  "runtime": "Ollama",
+  "version": "0.40.19",
+  "owned_port": 11478,
+  "artifacts": {
+    "binary": "[project/runtime artifact path omitted; hash retained]",
+    "binary_sha256": "4c36b256b7114b5170fa8cb6f5bfc9a59a43621e9d5cf5fccc944a072b84f9f1",
+    "archive_sha256": null,
+    "weights": "[project/runtime artifact path omitted; hash retained]",
+    "weight_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "version": "0.40.19"
+  },
+  "ephemeral_keys_created": false,
+  "ready": true,
+  "imported_manifest_sha256": "868089c495a96ca4a816cdfae611bb5962138349e34cbe77d27c43dd7f4da22c",
+  "quantization": "Q4_K_M",
+  "model": "project100-qwen078:latest",
+  "tokenizer": "Qwen2 embedded GGUF, covered by verified weight hash",
+  "configuration": {
+    "context": 2048,
+    "parallel": 1,
+    "cloud": false,
+    "raw_prompts_logged": false
+  },
+  "command": {
+    "started": true,
+    "timed_out": false,
+    "exit_code": 0,
+    "process_exited": true,
+    "process_group_closed": true,
+    "observed_seconds": 61.0194204589352
+  },
+  "child_exit_code": 0,
+  "cleanup": {
+    "owned_process_exited": true,
+    "owned_listener_closed": true,
+    "ephemeral_keys_removed": true,
+    "existing_local_keys_changed": false
+  },
+  "scope": "First frozen held-out authoring evaluation only; machine-specific artifact paths omitted, identity/hash/command/cleanup evidence retained."
+}
